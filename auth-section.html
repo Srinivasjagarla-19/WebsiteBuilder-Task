@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neo Auth · Premium Login & Signup</title>
+    <link rel="icon" type="image/png" href="images/neo-auth-icon.png" /> 
+    <link rel="stylesheet" href="auth-style.css" />
+  </head>
+  <body>
+    <div id="neo-auth-root">
+      <div class="neo-auth-shell" id="neoAuthShell">
+        <div class="neo-bg-layer" id="neoBgLayer">
+          <div class="neo-orb"></div>
+          <div class="neo-orb"></div>
+          <div class="neo-orb"></div>
+          <div class="neo-bg-rings"></div>
+          <div class="neo-parallax-halo" id="neoHalo"></div>
+        </div>
+
+        <div class="neo-auth-foreground">
+          <section class="neo-hero">
+            <div class="neo-brand-pill">
+              <div class="neo-brand-dot"></div>
+              <span>Secure Access · V2</span>
+            </div>
+            <h1>Sign in to your next generation workspace.</h1>
+            <p>
+              A refined, ultra-modern authentication surface for experiences that feel
+              as premium as your product.
+            </p>
+            <div class="neo-hero-meta">
+              <div class="neo-metric">
+                <strong>256-bit</strong>
+                <span>End-to-end protection</span>
+              </div>
+              <div class="neo-metric">
+                <strong>Real-time</strong>
+                <span>Session intelligence</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="neo-auth-card" aria-label="Authentication panel">
+            <div class="neo-card-glow"></div>
+            <div class="neo-auth-card-inner">
+              <header class="neo-tabs" aria-label="Login and signup tabs">
+                <div class="neo-tabs-left">
+                  <div class="neo-tab-active-pill" id="neoTabIndicator"></div>
+                  <button class="neo-tab active" data-target="loginPanel" type="button">
+                    Login
+                  </button>
+                  <button class="neo-tab" data-target="signupPanel" type="button">
+                    Sign up
+                  </button>
+                </div>
+                <div class="neo-tabs-right">
+                  <div class="neo-status-dot"></div>
+                  <span>Verified sessions · 99.99%</span>
+                </div>
+              </header>
+
+              <div class="neo-form-panels">
+                <div class="neo-panel active" id="loginPanel">
+                  <div class="neo-panel-title">
+                    <h2>Welcome back</h2>
+                    <span>Login to continue</span>
+                  </div>
+                  <form
+                    class="neo-form-row"
+                    id="neoLoginForm"
+                    method="post"
+                    action="https://forms.zohopublic.com/sample/login-submit"
+                  >
+                    <input type="hidden" name="formType" value="login" />
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="loginEmail">Email</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="loginEmail"
+                          name="email"
+                          type="email"
+                          placeholder="you@gmail.com"
+                          autocomplete="email"
+                          required
+                        />
+                      </div>
+                      <div class="neo-error-text" data-error-for="loginEmail"></div>
+                    </div>
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="loginPassword">Password</label>
+                        <a href="#forgot" onclick="event.preventDefault();">Forgot?</a>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="loginPassword"
+                          name="password"
+                          type="password"
+                          placeholder="Enter your password"
+                          autocomplete="current-password"
+                          required
+                        />
+                        <button
+                          type="button"
+                          class="neo-toggle-visibility"
+                          data-toggle-target="loginPassword"
+                          data-visible="false"
+                          aria-label="Toggle password visibility"
+                        >
+                          <span class="neo-eye-icon" aria-hidden="true"></span>
+                          <span class="neo-visually-hidden">Toggle password visibility</span>
+                        </button>
+                      </div>
+                      <div class="neo-error-text" data-error-for="loginPassword"></div>
+                    </div>
+
+                    <div class="neo-aux-row">
+                      <label class="neo-switch">
+                        <input type="checkbox" name="rememberMe" checked />
+                        <span class="neo-switch-track">
+                          <span class="neo-switch-thumb"></span>
+                        </span>
+                        <span>Remember this device</span>
+                      </label>
+                      <span>SSO available on next screen</span>
+                    </div>
+
+                    <div class="neo-actions-row">
+                      <button type="submit" class="neo-primary-btn">
+                        <span>Login</span>
+                        <span class="neo-arrow">↗</span>
+                      </button>
+                      <div class="neo-secondary-text">
+                        New here?
+                        <a href="#" data-switch-tab="signupPanel">Create an account</a>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+
+                <div class="neo-panel" id="signupPanel">
+                  <div class="neo-panel-title">
+                    <h2>Create account</h2>
+                    <span>Join in less than a minute</span>
+                  </div>
+                  <form
+                    class="neo-form-row"
+                    id="neoSignupForm"
+                    method="post"
+                    action="https://forms.zohopublic.com/sample/login-submit"
+                  >
+                    <input type="hidden" name="formType" value="signup" />
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="signupFullName">Full name</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="signupFullName"
+                          name="fullName"
+                          type="text"
+                          placeholder="First Last Name"
+                          autocomplete="name"
+                          required
+                        />
+                      </div>
+                      <div class="neo-error-text" data-error-for="signupFullName"></div>
+                    </div>
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="signupEmail">Email</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="signupEmail"
+                          name="email"
+                          type="email"
+                          placeholder="you@gmail.com"
+                          autocomplete="email"
+                          required
+                        />
+                      </div>
+                      <div class="neo-error-text" data-error-for="signupEmail"></div>
+                    </div>
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="signupPhone">Mobile number</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="signupPhone"
+                          name="phone"
+                          type="tel"
+                          placeholder="+91 1234567890"
+                          autocomplete="tel"
+                          required
+                        />
+                      </div>
+                      <div class="neo-error-text" data-error-for="signupPhone"></div>
+                    </div>
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="signupPassword">Password</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="signupPassword"
+                          name="password"
+                          type="password"
+                          placeholder="Create a strong password"
+                          autocomplete="new-password"
+                          required
+                        />
+                        <button
+                          type="button"
+                          class="neo-toggle-visibility"
+                          data-toggle-target="signupPassword"
+                          data-visible="false"
+                          aria-label="Toggle password visibility"
+                        >
+                          <span class="neo-eye-icon" aria-hidden="true"></span>
+                          <span class="neo-visually-hidden">Toggle password visibility</span>
+                        </button>
+                      </div>
+                      <div class="neo-error-text" data-error-for="signupPassword"></div>
+                    </div>
+
+                    <div class="neo-field">
+                      <div class="neo-label-row">
+                        <label for="signupConfirmPassword">Confirm password</label>
+                      </div>
+                      <div class="neo-input-shell">
+                        <div class="neo-input-icon"></div>
+                        <input
+                          id="signupConfirmPassword"
+                          name="confirmPassword"
+                          type="password"
+                          placeholder="Re-enter password"
+                          autocomplete="new-password"
+                          required
+                        />
+                        <button
+                          type="button"
+                          class="neo-toggle-visibility"
+                          data-toggle-target="signupConfirmPassword"
+                          data-visible="false"
+                          aria-label="Toggle password visibility"
+                        >
+                          <span class="neo-eye-icon" aria-hidden="true"></span>
+                          <span class="neo-visually-hidden">Toggle password visibility</span>
+                        </button>
+                      </div>
+                      <div class="neo-error-text" data-error-for="signupConfirmPassword"></div>
+                    </div>
+
+                    <div class="neo-aux-row">
+                      <label class="neo-switch">
+                        <input type="checkbox" name="terms" required />
+                        <span class="neo-switch-track">
+                          <span class="neo-switch-thumb"></span>
+                        </span>
+                        <span>I agree to terms</span>
+                      </label>
+                      <span>Cancel anytime</span>
+                    </div>
+
+                    <div class="neo-actions-row">
+                      <button type="submit" class="neo-primary-btn">
+                        <span>Sign up</span>
+                        <span class="neo-arrow">↗</span>
+                      </button>
+                      <div class="neo-secondary-text">
+                        Already have an account?
+                        <a href="#" data-switch-tab="loginPanel">Back to login</a>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <script src="auth-script.js"></script>
+  </body>
+</html>
